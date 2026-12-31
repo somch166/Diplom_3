@@ -1,0 +1,165 @@
+{
+  "uid" : "b1a8273437954620fa374b796ffaacdd",
+  "children" : [ {
+    "name" : "Stellar Burgers UI",
+    "children" : [ {
+      "name" : "Конструктор",
+      "children" : [ {
+        "name" : "Переход к разделу «Начинки»",
+        "children" : [ {
+          "name" : "switchToFillings",
+          "uid" : "eae7853aea35fdf6",
+          "parentUid" : "b50612acb1a0aaa1d26ba7cf27ebba32",
+          "status" : "passed",
+          "time" : {
+            "start" : 1798689992171,
+            "stop" : 1798690002436,
+            "duration" : 10265
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "b50612acb1a0aaa1d26ba7cf27ebba32"
+      }, {
+        "name" : "Переход к разделу «Соусы»",
+        "children" : [ {
+          "name" : "switchToSauces",
+          "uid" : "9e1da2112e90c597",
+          "parentUid" : "e5ef3bc04426135463d005433ad5e7c4",
+          "status" : "passed",
+          "time" : {
+            "start" : 1798690002518,
+            "stop" : 1798690005226,
+            "duration" : 2708
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "e5ef3bc04426135463d005433ad5e7c4"
+      }, {
+        "name" : "Переход к разделу «Булки»",
+        "children" : [ {
+          "name" : "switchToBuns",
+          "uid" : "2e513fd9f32c0b18",
+          "parentUid" : "44a316110e5a786aa695a7de0abb2951",
+          "status" : "passed",
+          "time" : {
+            "start" : 1798690005230,
+            "stop" : 1798690008794,
+            "duration" : 3564
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "44a316110e5a786aa695a7de0abb2951"
+      } ],
+      "uid" : "c48b6ff410495680fc97c64f257911d3"
+    }, {
+      "name" : "Вход",
+      "children" : [ {
+        "name" : "Вход через кнопку в форме регистрации",
+        "children" : [ {
+          "name" : "loginViaRegisterForm",
+          "uid" : "d9152854d16de721",
+          "parentUid" : "d16c6424f6c5b5664b28b3282a70a3da",
+          "status" : "passed",
+          "time" : {
+            "start" : 1798690008801,
+            "stop" : 1798690013192,
+            "duration" : 4391
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "d16c6424f6c5b5664b28b3282a70a3da"
+      }, {
+        "name" : "Вход через кнопку «Личный кабинет»",
+        "children" : [ {
+          "name" : "loginViaPersonalAccountButton",
+          "uid" : "a76bb0fd1ecf1083",
+          "parentUid" : "9f35fd54286a4eb906f154751255fdf1",
+          "status" : "passed",
+          "time" : {
+            "start" : 1798690013195,
+            "stop" : 1798690017228,
+            "duration" : 4033
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "9f35fd54286a4eb906f154751255fdf1"
+      }, {
+        "name" : "Вход по кнопке «Войти в аккаунт» на главной",
+        "children" : [ {
+          "name" : "loginViaMainLoginButton",
+          "uid" : "e323e619e5df8ef6",
+          "parentUid" : "a492dbf811575129e50d21a9ba425053",
+          "status" : "passed",
+          "time" : {
+            "start" : 1798690017231,
+            "stop" : 1798690021439,
+            "duration" : 4208
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "a492dbf811575129e50d21a9ba425053"
+      }, {
+        "name" : "Вход через кнопку в форме восстановления пароля",
+        "children" : [ {
+          "name" : "loginViaForgotPasswordForm",
+          "uid" : "4033e9b9a7ca6bf2",
+          "parentUid" : "c8404762cd0dd120685797b2893d372f",
+          "status" : "passed",
+          "time" : {
+            "start" : 1798690021444,
+            "stop" : 1798690025738,
+            "duration" : 4294
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "c8404762cd0dd120685797b2893d372f"
+      } ],
+      "uid" : "c33954afd413c4fed64e75db55ade230"
+    }, {
+      "name" : "Регистрация",
+      "children" : [ {
+        "name" : "Успешная регистрация",
+        "children" : [ {
+          "name" : "registerSuccess",
+          "uid" : "c5dec66011c8da8f",
+          "parentUid" : "ea910f974b2cfa8d2f59f8fdf4154940",
+          "status" : "passed",
+          "time" : {
+            "start" : 1798690025747,
+            "stop" : 1798690029951,
+            "duration" : 4204
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "ea910f974b2cfa8d2f59f8fdf4154940"
+      }, {
+        "name" : "Ошибка для некорректного пароля",
+        "children" : [ {
+          "name" : "registerWithShortPasswordFail",
+          "uid" : "b27b1b22a92f53de",
+          "parentUid" : "82347c86f3e46decf67120397217e7fc",
+          "status" : "passed",
+          "time" : {
+            "start" : 1798690029954,
+            "stop" : 1798690033020,
+            "duration" : 3066
+          },
+          "flaky" : false,
+          "parameters" : [ ]
+        } ],
+        "uid" : "82347c86f3e46decf67120397217e7fc"
+      } ],
+      "uid" : "af8470c63690a00334e01b0873f33f9c"
+    } ],
+    "uid" : "e499ed6f07a81c2322e6062cf0a6ec6b"
+  } ],
+  "name" : "behaviors"
+}

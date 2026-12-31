@@ -1,0 +1,91 @@
+[ {
+  "uid" : "a76bb0fd1ecf1083",
+  "name" : "loginViaPersonalAccountButton",
+  "time" : {
+    "start" : 1798690013195,
+    "stop" : 1798690017228,
+    "duration" : 4033
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "4033e9b9a7ca6bf2",
+  "name" : "loginViaForgotPasswordForm",
+  "time" : {
+    "start" : 1798690021444,
+    "stop" : 1798690025738,
+    "duration" : 4294
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "d9152854d16de721",
+  "name" : "loginViaRegisterForm",
+  "time" : {
+    "start" : 1798690008801,
+    "stop" : 1798690013192,
+    "duration" : 4391
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "c5dec66011c8da8f",
+  "name" : "registerSuccess",
+  "time" : {
+    "start" : 1798690025747,
+    "stop" : 1798690029951,
+    "duration" : 4204
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "b27b1b22a92f53de",
+  "name" : "registerWithShortPasswordFail",
+  "time" : {
+    "start" : 1798690029954,
+    "stop" : 1798690033020,
+    "duration" : 3066
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "2e513fd9f32c0b18",
+  "name" : "switchToBuns",
+  "time" : {
+    "start" : 1798690005230,
+    "stop" : 1798690008794,
+    "duration" : 3564
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "e323e619e5df8ef6",
+  "name" : "loginViaMainLoginButton",
+  "time" : {
+    "start" : 1798690017231,
+    "stop" : 1798690021439,
+    "duration" : 4208
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "eae7853aea35fdf6",
+  "name" : "switchToFillings",
+  "time" : {
+    "start" : 1798689992171,
+    "stop" : 1798690002436,
+    "duration" : 10265
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "9e1da2112e90c597",
+  "name" : "switchToSauces",
+  "time" : {
+    "start" : 1798690002518,
+    "stop" : 1798690005226,
+    "duration" : 2708
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]

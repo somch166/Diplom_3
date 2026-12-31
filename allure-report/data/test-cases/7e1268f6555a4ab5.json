@@ -1,0 +1,67 @@
+{
+  "uid" : "7e1268f6555a4ab5",
+  "name" : "registerWithShortPasswordFail",
+  "fullName" : "stellarburgers.tests.RegistrationTest.registerWithShortPasswordFail",
+  "historyId" : "e5f18936cc8fd93881d62c86e0168894",
+  "time" : {
+    "start" : 1798689978913,
+    "stop" : 1798689981350,
+    "duration" : 2437
+  },
+  "description" : "Пароль менее 6 символов — отображается сообщение «Некорректный пароль»",
+  "descriptionHtml" : "<p>Пароль менее 6 символов — отображается сообщение «Некорректный пароль»</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "stellarburgers.tests"
+  }, {
+    "name" : "testClass",
+    "value" : "stellarburgers.tests.RegistrationTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "registerWithShortPasswordFail"
+  }, {
+    "name" : "suite",
+    "value" : "stellarburgers.tests.RegistrationTest"
+  }, {
+    "name" : "host",
+    "value" : "Soma"
+  }, {
+    "name" : "thread",
+    "value" : "16656@Soma.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "story",
+    "value" : "Ошибка для некорректного пароля"
+  }, {
+    "name" : "feature",
+    "value" : "Регистрация"
+  }, {
+    "name" : "epic",
+    "value" : "Stellar Burgers UI"
+  }, {
+    "name" : "browser",
+    "value" : "chrome"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "7e1268f6555a4ab5.json",
+  "parameterValues" : [ ]
+}

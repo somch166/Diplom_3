@@ -1,0 +1,75 @@
+{
+  "uid" : "2e513fd9f32c0b18",
+  "name" : "switchToBuns",
+  "fullName" : "stellarburgers.tests.ConstructorTest.switchToBuns",
+  "historyId" : "1d30d991fd99ba1a64cd41c7bde18508",
+  "time" : {
+    "start" : 1798690005230,
+    "stop" : 1798690008794,
+    "duration" : 3564
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "stellarburgers.tests"
+  }, {
+    "name" : "testClass",
+    "value" : "stellarburgers.tests.ConstructorTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "switchToBuns"
+  }, {
+    "name" : "suite",
+    "value" : "stellarburgers.tests.ConstructorTest"
+  }, {
+    "name" : "host",
+    "value" : "Soma"
+  }, {
+    "name" : "thread",
+    "value" : "5616@Soma.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "story",
+    "value" : "Переход к разделу «Булки»"
+  }, {
+    "name" : "feature",
+    "value" : "Конструктор"
+  }, {
+    "name" : "epic",
+    "value" : "Stellar Burgers UI"
+  }, {
+    "name" : "browser",
+    "value" : "yandex"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "fe9ebcc010964348",
+      "status" : "passed",
+      "time" : {
+        "start" : 1798689958538,
+        "stop" : 1798689961272,
+        "duration" : 2734
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "2e513fd9f32c0b18.json",
+  "parameterValues" : [ ]
+}

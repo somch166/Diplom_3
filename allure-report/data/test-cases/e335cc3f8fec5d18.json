@@ -1,0 +1,65 @@
+{
+  "uid" : "e335cc3f8fec5d18",
+  "name" : "loginViaForgotPasswordForm",
+  "fullName" : "stellarburgers.tests.LoginTest.loginViaForgotPasswordForm",
+  "historyId" : "6b707c4325ecb7223c1c2bad73a8370d",
+  "time" : {
+    "start" : 1798689971631,
+    "stop" : 1798689975351,
+    "duration" : 3720
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "stellarburgers.tests"
+  }, {
+    "name" : "testClass",
+    "value" : "stellarburgers.tests.LoginTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "loginViaForgotPasswordForm"
+  }, {
+    "name" : "suite",
+    "value" : "stellarburgers.tests.LoginTest"
+  }, {
+    "name" : "host",
+    "value" : "Soma"
+  }, {
+    "name" : "thread",
+    "value" : "16656@Soma.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "story",
+    "value" : "Вход через кнопку в форме восстановления пароля"
+  }, {
+    "name" : "feature",
+    "value" : "Вход"
+  }, {
+    "name" : "epic",
+    "value" : "Stellar Burgers UI"
+  }, {
+    "name" : "browser",
+    "value" : "chrome"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "e335cc3f8fec5d18.json",
+  "parameterValues" : [ ]
+}
