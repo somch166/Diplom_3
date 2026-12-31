@@ -1,6 +1,7 @@
 package stellarburgers.tests;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
+import io.qameta.allure.Allure;
 import org.junit.After;
 import org.junit.Before;
 import org.openqa.selenium.WebDriver;
@@ -17,6 +18,10 @@ public class BaseUiTest {
     @Before
     public void setUp() {
         String browser = System.getProperty("browser", "chrome");
+
+        // Метка браузера в Allure-отчёте
+        Allure.label("browser", browser);
+
         ChromeOptions options = new ChromeOptions();
 
         if ("yandex".equalsIgnoreCase(browser)) {
@@ -45,7 +50,6 @@ public class BaseUiTest {
                     .usingDriverExecutable(driverFile)
                     .build();
 
-            // Ищем browser.exe в нескольких возможных местах
             String browserPath = System.getProperty("yandex.browser.binary");
             if (browserPath == null) {
                 String[] candidates = {

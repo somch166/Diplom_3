@@ -1,5 +1,6 @@
 package stellarburgers.pages;
 
+import io.qameta.allure.Step;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
@@ -16,6 +17,7 @@ public class RegisterPage extends BasePage {
         super(driver);
     }
 
+    @Step("Зарегистрировать пользователя: {email}")
     public void register(String name, String email, String password) {
         type(nameInput, name);
         type(emailInput, email);
@@ -23,10 +25,12 @@ public class RegisterPage extends BasePage {
         click(registerButton);
     }
 
+    @Step("Получить текст ошибки на форме регистрации")
     public String getErrorMessage() {
         return wait.until(org.openqa.selenium.support.ui.ExpectedConditions.visibilityOfElementLocated(errorMessage)).getText();
     }
 
+    @Step("Нажать ссылку «Войти» на форме регистрации")
     public void clickLoginLink() {
         click(loginLink);
     }

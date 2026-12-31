@@ -1,5 +1,6 @@
 package stellarburgers.pages;
 
+import io.qameta.allure.Step;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -20,55 +21,51 @@ public class MainPage extends BasePage {
         super(driver);
     }
 
+    @Step("Открыть главную страницу")
     public void open() {
         driver.get(URL);
     }
 
+    @Step("Нажать кнопку «Войти в аккаунт»")
     public void clickLoginAccountButton() {
         click(loginAccountButton);
     }
 
+    @Step("Нажать «Личный Кабинет»")
     public void clickPersonalAccountLink() {
         click(personalAccountLink);
     }
 
+    @Step("Перейти к разделу «Булки»")
     public void clickBunsTab() {
         click(bunsTab);
     }
 
+    @Step("Перейти к разделу «Соусы»")
     public void clickSaucesTab() {
         click(saucesTab);
     }
 
+    @Step("Перейти к разделу «Начинки»")
     public void clickFillingsTab() {
         click(fillingsTab);
     }
 
+    @Step("Проверить видимость кнопки «Оформить заказ»")
     public boolean isOrderButtonVisible() {
         return isVisible(orderButton);
     }
 
-    public String getActiveTabText() {
-        return wait.until(ExpectedConditions.visibilityOfElementLocated(activeTab)).getText().trim();
-    }
-
+    @Step("Дождаться активной вкладки: {text}")
     public void waitActiveTabText(String text) {
-        wait.until(ExpectedConditions.and(
-                ExpectedConditions.visibilityOfElementLocated(activeTab),
-                ExpectedConditions.textToBePresentInElementLocated(activeTab, text)
-        ));
+        wait.until(ExpectedConditions.textToBePresentInElementLocated(activeTab, text));
     }
 
+    @Step("Проверить, что активная вкладка содержит текст: {text}")
     public boolean isActiveTabText(String text) {
         try {
-            return wait.until(driver -> {
-                try {
-                    String current = driver.findElement(activeTab).getText().trim();
-                    return driver.findElement(activeTab).isDisplayed() && current.contains(text);
-                } catch (Exception e) {
-                    return false;
-                }
-            });
+            waitActiveTabText(text);
+            return true;
         } catch (Exception e) {
             return false;
         }

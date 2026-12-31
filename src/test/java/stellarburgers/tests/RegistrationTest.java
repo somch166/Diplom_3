@@ -1,6 +1,7 @@
 package stellarburgers.tests;
 
 import io.qameta.allure.Description;
+import io.qameta.allure.junit4.DisplayName;
 import io.qameta.allure.Epic;
 import io.qameta.allure.Feature;
 import io.qameta.allure.Story;
@@ -19,6 +20,7 @@ public class RegistrationTest extends BaseUiTest {
 
     @Test
     @Story("Успешная регистрация")
+    @DisplayName("Успешная регистрация пользователя")
     @Description("Регистрация уникального пользователя с паролем 6+ символов и последующий вход")
     public void registerSuccess() {
         MainPage mainPage = new MainPage(driver);
@@ -35,7 +37,6 @@ public class RegistrationTest extends BaseUiTest {
         RegisterPage registerPage = new RegisterPage(driver);
         registerPage.register("Name_" + unique, email, password);
 
-        // После регистрации открываем главную и входим через кнопку «Войти в аккаунт»
         mainPage.open();
         mainPage.clickLoginAccountButton();
         loginPage = new LoginPage(driver);
@@ -46,6 +47,7 @@ public class RegistrationTest extends BaseUiTest {
 
     @Test
     @Story("Ошибка для некорректного пароля")
+    @DisplayName("Ошибка при пароле короче 6 символов")
     @Description("Пароль менее 6 символов — отображается сообщение «Некорректный пароль»")
     public void registerWithShortPasswordFail() {
         MainPage mainPage = new MainPage(driver);
